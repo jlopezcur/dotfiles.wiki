@@ -12,3 +12,8 @@ sudo pacman -S pulseaudio pulseaudio-alsa xorg xorg-xinit \
 npm i -g neovim
 ```
 
+For fun:
+
+```shell
+sudo pacman -S cmatrix
+```
