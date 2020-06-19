@@ -3,7 +3,9 @@ After [instalation](https://wiki.archlinux.org/index.php/Installation_guide)
 ```shell
 sudo pacman -S pulseaudio pulseaudio-alsa xorg xorg-xinit \
    xorg-server xmonad xmonad-contrib git unzip tree time \
-   dnsutils htop python arandr python-neovim
+   dnsutils htop python arandr python-neovim \
+   inkscape gimp scribus krita gpick \
+   zathura feh 
 ```
 
 - Install nvm from its site
