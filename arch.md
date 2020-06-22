@@ -6,7 +6,8 @@ sudo pacman -S pulseaudio pulseaudio-alsa xorg xorg-xinit \
    dnsutils htop python arandr python-neovim \
    inkscape gimp scribus krita gpick \
    zathura feh \
-   git unzip tree time
+   git unzip tree time \
+   texlive-most
 ```
 
 - Install nvm from its site
